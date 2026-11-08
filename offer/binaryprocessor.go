@@ -6,8 +6,8 @@ import (
 	"io"
 	"net/http"
 
-	"github.com/rickb777/acceptable/contenttype"
-	dpkg "github.com/rickb777/acceptable/data"
+	"github.com/rickb777/acceptable/v2/contenttype"
+	dpkg "github.com/rickb777/acceptable/v2/data"
 )
 
 // ImageJPEG is an Offer for image/jpeg content using BinaryProcessor.

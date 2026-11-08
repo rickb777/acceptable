@@ -4,10 +4,10 @@ import (
 	"fmt"
 	"net/http"
 
-	"github.com/rickb777/acceptable/contenttype"
-	dpkg "github.com/rickb777/acceptable/data"
-	"github.com/rickb777/acceptable/headername"
-	offerpkg "github.com/rickb777/acceptable/offer"
+	"github.com/rickb777/acceptable/v2/contenttype"
+	dpkg "github.com/rickb777/acceptable/v2/data"
+	"github.com/rickb777/acceptable/v2/headername"
+	offerpkg "github.com/rickb777/acceptable/v2/offer"
 )
 
 // NoMatchAccepted is a function used by RenderBestMatch when no match has been found.

@@ -5,8 +5,8 @@ import (
 	"strings"
 	"testing"
 
-	dpkg "github.com/rickb777/acceptable/data"
-	"github.com/rickb777/acceptable/header"
+	dpkg "github.com/rickb777/acceptable/v2/data"
+	"github.com/rickb777/acceptable/v2/header"
 	"github.com/rickb777/expect"
 )
 

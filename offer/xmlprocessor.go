@@ -6,9 +6,9 @@ import (
 	"net/http"
 	"strings"
 
-	"github.com/rickb777/acceptable/contenttype"
-	dpkg "github.com/rickb777/acceptable/data"
-	"github.com/rickb777/acceptable/internal"
+	"github.com/rickb777/acceptable/v2/contenttype"
+	dpkg "github.com/rickb777/acceptable/v2/data"
+	"github.com/rickb777/acceptable/v2/internal"
 )
 
 // XML constructs an XML Offer easily.

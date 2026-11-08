@@ -7,7 +7,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/rickb777/acceptable/internal"
+	"github.com/rickb777/acceptable/v2/internal"
 )
 
 const (

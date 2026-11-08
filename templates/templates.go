@@ -8,7 +8,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/rickb777/acceptable/offer"
+	"github.com/rickb777/acceptable/v2/offer"
 	"github.com/spf13/afero"
 )
 

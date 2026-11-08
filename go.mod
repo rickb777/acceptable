@@ -1,4 +1,4 @@
-module github.com/rickb777/acceptable
+module github.com/rickb777/acceptable/v2
 
 go 1.26.0
 

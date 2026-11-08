@@ -5,11 +5,11 @@ import (
 	"net/http/httptest"
 	"testing"
 
-	"github.com/rickb777/acceptable"
-	"github.com/rickb777/acceptable/header"
-	. "github.com/rickb777/acceptable/headername"
-	"github.com/rickb777/acceptable/offer"
-	"github.com/rickb777/acceptable/templates"
+	"github.com/rickb777/acceptable/v2"
+	"github.com/rickb777/acceptable/v2/header"
+	. "github.com/rickb777/acceptable/v2/headername"
+	"github.com/rickb777/acceptable/v2/offer"
+	"github.com/rickb777/acceptable/v2/templates"
 	"github.com/rickb777/expect"
 )
 

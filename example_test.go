@@ -7,11 +7,11 @@ import (
 	"net/http/httptest"
 	"sort"
 
-	"github.com/rickb777/acceptable"
-	"github.com/rickb777/acceptable/data"
-	"github.com/rickb777/acceptable/headername"
-	"github.com/rickb777/acceptable/offer"
-	"github.com/rickb777/acceptable/templates"
+	"github.com/rickb777/acceptable/v2"
+	"github.com/rickb777/acceptable/v2/data"
+	"github.com/rickb777/acceptable/v2/headername"
+	"github.com/rickb777/acceptable/v2/offer"
+	"github.com/rickb777/acceptable/v2/templates"
 )
 
 func Example() {

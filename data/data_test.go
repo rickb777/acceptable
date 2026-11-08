@@ -8,7 +8,7 @@ import (
 	"testing"
 	"time"
 
-	. "github.com/rickb777/acceptable/headername"
+	. "github.com/rickb777/acceptable/v2/headername"
 	"github.com/rickb777/expect"
 )
 

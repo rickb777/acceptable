@@ -5,7 +5,7 @@ import (
 	"testing"
 	"time"
 
-	. "github.com/rickb777/acceptable/header"
+	. "github.com/rickb777/acceptable/v2/header"
 	"github.com/rickb777/expect"
 )
 

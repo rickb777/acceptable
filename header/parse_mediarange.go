@@ -4,7 +4,7 @@ import (
 	sort "sort"
 	"strings"
 
-	"github.com/rickb777/acceptable/internal"
+	"github.com/rickb777/acceptable/v2/internal"
 )
 
 // ParseMediaRanges splits a prioritised "Accept" header value and sorts the

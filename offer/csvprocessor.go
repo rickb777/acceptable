@@ -7,8 +7,8 @@ import (
 	"net/http"
 	"reflect"
 
-	"github.com/rickb777/acceptable/contenttype"
-	dpkg "github.com/rickb777/acceptable/data"
+	"github.com/rickb777/acceptable/v2/contenttype"
+	dpkg "github.com/rickb777/acceptable/v2/data"
 )
 
 // CSV constructs a CSV Offer easily.

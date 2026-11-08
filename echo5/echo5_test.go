@@ -6,12 +6,12 @@ import (
 	"testing"
 
 	"github.com/labstack/echo/v5"
-	. "github.com/rickb777/acceptable/contenttype"
-	dpkg "github.com/rickb777/acceptable/data"
-	"github.com/rickb777/acceptable/echo5"
-	"github.com/rickb777/acceptable/header"
-	. "github.com/rickb777/acceptable/headername"
-	"github.com/rickb777/acceptable/offer"
+	. "github.com/rickb777/acceptable/v2/contenttype"
+	dpkg "github.com/rickb777/acceptable/v2/data"
+	"github.com/rickb777/acceptable/v2/echo5"
+	"github.com/rickb777/acceptable/v2/header"
+	. "github.com/rickb777/acceptable/v2/headername"
+	"github.com/rickb777/acceptable/v2/offer"
 	"github.com/rickb777/expect"
 )
 

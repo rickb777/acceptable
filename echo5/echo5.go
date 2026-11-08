@@ -2,8 +2,8 @@ package echo5
 
 import (
 	"github.com/labstack/echo/v5"
-	"github.com/rickb777/acceptable"
-	"github.com/rickb777/acceptable/offer"
+	"github.com/rickb777/acceptable/v2"
+	"github.com/rickb777/acceptable/v2/offer"
 )
 
 // RenderBestMatch uses BestRequestMatch to find the best matching offer for the request,

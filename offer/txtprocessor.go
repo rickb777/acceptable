@@ -7,8 +7,8 @@ import (
 	"net/http"
 	"strings"
 
-	dpkg "github.com/rickb777/acceptable/data"
-	"github.com/rickb777/acceptable/internal"
+	dpkg "github.com/rickb777/acceptable/v2/data"
+	"github.com/rickb777/acceptable/v2/internal"
 )
 
 // Text returns an Offer for text/subtype content using TXTProcessor.

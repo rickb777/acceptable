@@ -6,9 +6,9 @@ import (
 	"net/http"
 	"strings"
 
-	dpkg "github.com/rickb777/acceptable/data"
-	"github.com/rickb777/acceptable/header"
-	"github.com/rickb777/acceptable/internal"
+	dpkg "github.com/rickb777/acceptable/v2/data"
+	"github.com/rickb777/acceptable/v2/header"
+	"github.com/rickb777/acceptable/v2/internal"
 )
 
 // Processor is a function that renders content according to the matched result.

@@ -4,8 +4,8 @@ import (
 	"net/http"
 	"testing"
 
-	. "github.com/rickb777/acceptable/header"
-	"github.com/rickb777/acceptable/headername"
+	. "github.com/rickb777/acceptable/v2/header"
+	"github.com/rickb777/acceptable/v2/headername"
 	"github.com/rickb777/expect"
 )
 

@@ -3,8 +3,8 @@ package templates
 import (
 	"html/template"
 
-	"github.com/rickb777/acceptable/contenttype"
-	"github.com/rickb777/acceptable/offer"
+	"github.com/rickb777/acceptable/v2/contenttype"
+	"github.com/rickb777/acceptable/v2/offer"
 )
 
 // TextHtmlOffer is an Offer for text/html content using the Template() processor.

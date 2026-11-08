@@ -5,8 +5,8 @@ import (
 	"net/http"
 	"time"
 
-	"github.com/rickb777/acceptable/header"
-	. "github.com/rickb777/acceptable/headername"
+	"github.com/rickb777/acceptable/v2/header"
+	. "github.com/rickb777/acceptable/v2/headername"
 )
 
 type Chosen struct {

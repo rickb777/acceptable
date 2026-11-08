@@ -6,7 +6,7 @@ import (
 	"net/http"
 	"strings"
 
-	"github.com/rickb777/acceptable/headername"
+	"github.com/rickb777/acceptable/v2/headername"
 )
 
 // ContentType is a media type as defined in RFC-2045, RFC-2046, RFC-2231
