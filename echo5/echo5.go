@@ -1,7 +1,7 @@
-package echo4
+package echo5
 
 import (
-	"github.com/labstack/echo/v4"
+	"github.com/labstack/echo/v5"
 	"github.com/rickb777/acceptable"
 	"github.com/rickb777/acceptable/offer"
 )
@@ -9,7 +9,7 @@ import (
 // RenderBestMatch uses BestRequestMatch to find the best matching offer for the request,
 // and then renders the response.
 // If statusCode is 0, the default (200-status OK) will be used.
-func RenderBestMatch(c echo.Context, statusCode int, template string, available ...offer.Offer) error {
+func RenderBestMatch(c *echo.Context, statusCode int, template string, available ...offer.Offer) error {
 	return acceptable.RespondWith{
 		StatusCode: statusCode,
 		Template:   template,
@@ -34,6 +34,6 @@ func RenderBestMatch(c echo.Context, statusCode int, template string, available 
 // If no available offers are provided, the response will always be nil. Note too that
 // Ajax requests will result in nil being returned if no offer is capable of handling
 // them, even if other offers are provided.
-func BestRequestMatch(c echo.Context, available ...offer.Offer) *offer.Match {
+func BestRequestMatch(c *echo.Context, available ...offer.Offer) *offer.Match {
 	return acceptable.BestRequestMatch(c.Request(), available...)
 }

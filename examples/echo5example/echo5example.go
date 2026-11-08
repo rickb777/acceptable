@@ -4,11 +4,11 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/labstack/echo/v4"
-	"github.com/labstack/echo/v4/middleware"
+	"github.com/labstack/echo/v5"
+	"github.com/labstack/echo/v5/middleware"
 	"github.com/rickb777/acceptable"
 	"github.com/rickb777/acceptable/data"
-	"github.com/rickb777/acceptable/echo4"
+	"github.com/rickb777/acceptable/echo5"
 	"github.com/rickb777/acceptable/examples"
 	"github.com/rickb777/acceptable/offer"
 	"github.com/rickb777/acceptable/templates"
@@ -49,11 +49,14 @@ func main() {
 	e.GET("/*", hello)
 
 	// Start server
-	e.Logger.Fatal(e.Start(":8080"))
+	err := e.Start(":8080")
+	if err != nil {
+		e.Logger.Error(err.Error())
+	}
 }
 
 // Handler
-func hello(c echo.Context) error {
+func hello(c *echo.Context) error {
 	// example lazy data source (although this one just returns a fixed value)
 	lazyEn := data.Lazy(func(chosen data.Chosen) (any, error) {
 		return examples.EN, nil
@@ -61,7 +64,7 @@ func hello(c echo.Context) error {
 
 	template := c.Request().URL.String()[1:]
 
-	return echo4.RenderBestMatch(c, 200, template,
+	return echo5.RenderBestMatch(c, 200, template,
 		offer.JSON("  ").
 			With(lazyEn, "EN").With(examples.FR, "FR").With(examples.ES, "ES").With(examples.RU, "RU"),
 

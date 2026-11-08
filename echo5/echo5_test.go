@@ -1,14 +1,14 @@
-package echo4_test
+package echo5_test
 
 import (
 	"net/http"
 	"net/http/httptest"
 	"testing"
 
-	"github.com/labstack/echo/v4"
+	"github.com/labstack/echo/v5"
 	. "github.com/rickb777/acceptable/contenttype"
 	dpkg "github.com/rickb777/acceptable/data"
-	"github.com/rickb777/acceptable/echo4"
+	"github.com/rickb777/acceptable/echo5"
 	"github.com/rickb777/acceptable/header"
 	. "github.com/rickb777/acceptable/headername"
 	"github.com/rickb777/acceptable/offer"
@@ -30,7 +30,7 @@ func TestBestRequestMatch_should_match_best_offer(t *testing.T) {
 	ec := e.NewContext(req, w)
 
 	// When ...
-	match := echo4.BestRequestMatch(ec, oa, ob, oc, od, oe)
+	match := echo5.BestRequestMatch(ec, oa, ob, oc, od, oe)
 
 	// Then ...
 	expect.Value(match.Data.Content(dpkg.Chosen{Language: "en"})).ToBe(t, "hello")
@@ -54,7 +54,7 @@ func TestRenderBestMatch_should_use_default_processor_if_no_accept_header(t *tes
 	//c.SetParamValues("jon@labstack.com")
 
 	// When ...
-	err := echo4.RenderBestMatch(ec, 200, "", oa, ob, oc, od, oe)
+	err := echo5.RenderBestMatch(ec, 200, "", oa, ob, oc, od, oe)
 
 	// Then ...
 	expect.Error(err).Not().ToHaveOccurred(t)
@@ -74,7 +74,7 @@ func TestRenderBestMatch_should_give_JSON_response_for_ajax_requests(t *testing.
 	ec := e.NewContext(req, w)
 
 	// When ...
-	err := echo4.RenderBestMatch(ec, 201, "", oa)
+	err := echo5.RenderBestMatch(ec, 201, "", oa)
 
 	// Then ...
 	expect.Error(err).Not().ToHaveOccurred(t)
